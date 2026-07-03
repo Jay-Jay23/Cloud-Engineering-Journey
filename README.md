@@ -1,2 +1,3 @@
 # Cloud-Engineering-Journey
-Learning Cloud on Microsoft Azure
+
+Learning Cloud on Microsoft Azure.
